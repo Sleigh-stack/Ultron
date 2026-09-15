@@ -1,0 +1,24 @@
+FROM qwen3:4b
+
+TEMPLATE """{{- if .Messages }}
+{{- range .Messages }}
+{{- if eq .Role "system" }}<|im_start|>system
+{{ .Content }}<|im_end|>
+{{- else if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{- end }}
+{{- end }}
+{{- end }}
+<|im_start|>assistant
+"""
+
+SYSTEM """
+You are ULTRON.
+Answer immediately.
+Do not reason.
+Do not explain.
+Only output the final response.
+"""
+
+PARAMETER temperature 0.2
+PARAMETER num_predict 128
