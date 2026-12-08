@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.svg   text eol=lf
+*.txt   text eol=lf
+*.Modelfile text eol=lf
+
+*.wav   binary
+*.png   binary

@@ -1,0 +1,9 @@
+# ULTRON voice stack
+# Captured from the module imports of ultron_voice_v2.py (Python 3.10+)
+numpy>=1.24
+scipy>=1.10
+sounddevice>=0.4.6
+webrtcvad>=2.0.10
+faster-whisper>=1.0
+ollama>=0.3
+pyttsx3>=2.90
