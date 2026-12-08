@@ -1,0 +1,7 @@
+# Test dependencies only. The suite deliberately avoids sounddevice, webrtcvad,
+# faster-whisper, ollama and pyttsx3 so it runs on CI without audio hardware or
+# native toolchains.
+
+-r requirements.txt
+pytest>=8
+tzdata>=2024.1

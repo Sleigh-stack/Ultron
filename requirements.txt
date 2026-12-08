@@ -1,5 +1,7 @@
-# ULTRON voice stack
-# Captured from the module imports of ultron_voice_v2.py (Python 3.10+)
+# Runtime dependencies for the ULTRON voice assistant.
+# Install with:  pip install -r requirements.txt
+# Then run:      python -m ultron
+
 numpy>=1.24
 scipy>=1.10
 sounddevice>=0.4.6
@@ -7,3 +9,7 @@ webrtcvad>=2.0.10
 faster-whisper>=1.0
 ollama>=0.3
 pyttsx3>=2.90
+
+# Windows ships no IANA timezone database. Without this, ZoneInfo falls back to
+# system local time and logs a warning.
+tzdata>=2024.1

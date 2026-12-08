@@ -35,3 +35,6 @@ temp*.wav
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Test virtualenvs (any name)
+.venv*/
